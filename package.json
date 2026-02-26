@@ -1,6 +1,6 @@
 {
   "name": "@torqlab/get-activity-image-generation-prompt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Creates image generation prompt from activity signals for AI-powered fitness visualization.",
   "license": "MIT",
   "author": {
