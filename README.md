@@ -1,3 +1,5 @@
+[![Publish](https://github.com/torqlab/get-image-generation-prompt/actions/workflows/publish.yml/badge.svg)](https://github.com/torqlab/get-image-generation-prompt/actions/workflows/publish.yml)
+
 # @torqlab/get-activity-image-generation-prompt
 
 Generate image generation prompts from activity signals for AI-powered fitness visualization.
